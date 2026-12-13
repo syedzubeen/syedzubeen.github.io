@@ -94,7 +94,14 @@
        the grid flow from 1 to 4 columns; wide screens are fixed at 5. */
     .apps { display:grid; grid-template-columns:repeat(auto-fill, minmax(16rem,1fr));
             gap:1.1rem; }
-    @media (min-width:75rem) { .apps { grid-template-columns:repeat(5, minmax(0,1fr)); } }
+    /* Wide screens: five across. The sidebar becomes a header row (its app list is
+       repeated in the footer) so each card gets the width it needs. */
+    @media (min-width:75rem) {
+      .layout { grid-template-columns:minmax(0,1fr); gap:1.25rem; max-width:110rem; margin:0 auto; }
+      .side nav { display:none; }
+      main { max-width:none; }
+      .apps { grid-template-columns:repeat(5, minmax(0,1fr)); }
+    }
     /* Category grouping: a section label per category, shown only when
        GROUP_BY_CATEGORY is on. Kept minimal so it scales to a directory. */
     .cat-label { grid-column:1/-1; font-size:.7rem; font-weight:700;
