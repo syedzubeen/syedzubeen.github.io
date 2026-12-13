@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zoob.in: a small portfolio of offline-first Android apps by Zubeen. Flirtle, PixLite, Chipper and PDF Tools.">
+  <meta name="description" content="Zoob.in: a small portfolio of Android apps by Zubeen. Flirtle, PixLite, Chipper and PDF Tools.">
   <meta name="color-scheme" content="light dark">
-  <meta property="og:title" content="Zoob.in: small, offline-first apps">
-  <meta property="og:description" content="A short showcase of the apps in my portfolio. Built to work offline, no account required.">
+  <meta property="og:title" content="Zoob.in: small, focused apps">
+  <meta property="og:description" content="A short showcase of the apps in my portfolio. Each does one job well, no account required.">
   <meta property="og:type" content="website">
   <!-- App-grid mark, inline so it needs no route and no static mount. Four lamps
        in a 2x2 grid: the portfolio is a grid of apps. Inverts on dark chrome. -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3Erect{fill:%230a0a0a}@media(prefers-color-scheme:dark){rect{fill:%23f5f5f5}}%3C/style%3E%3Crect x='4' y='4' width='11' height='11' rx='3'/%3E%3Crect x='17' y='4' width='11' height='11' rx='3'/%3E%3Crect x='4' y='17' width='11' height='11' rx='3'/%3E%3Crect x='17' y='17' width='11' height='11' rx='3'/%3E%3C/svg%3E">
-  <title>Zoob.in: small, offline-first apps</title>
+  <title>Zoob.in: small, focused apps</title>
   <script>
     /* Applied before first paint so a stored choice never flashes the OS default first. */
     (function () {
@@ -249,13 +249,13 @@
         <rect x="1" y="9" width="6" height="6" rx="1.6"/>
         <rect x="9" y="9" width="6" height="6" rx="1.6"/>
       </svg><span class="type">Zoob.in</span></h1>
-    <p class="essence">Small, offline-first apps.</p>
+    <p class="essence">Small, focused apps.</p>
     <nav aria-label="Apps" id="nav"></nav>
   </aside>
 
 <main>
   <p class="sub">A short showcase of the apps I build. Each one is a small, focused
-     Android tool designed to do a single job well: offline-first, with no
+     Android tool designed to do a single job well, with no
      account required and no subscription. Some are free to use and supported
      by ads; each app's privacy policy states exactly what that means for it.</p>
 
@@ -267,7 +267,7 @@
   <noscript>
     <section class="apps" aria-label="Apps">
       <article class="app"><div class="titlebar"><span>Flirtle</span><span class="plat">Android</span></div><div class="body"><h3>Flirtle</h3><p class="tag">Better dating-app prompts, drafted for you.</p><div class="actions"><a class="privlink" href="https://syedzubeen.github.io/flirtle-privacy/">Privacy policy</a></div></div></article>
-      <article class="app"><div class="titlebar"><span>PixLite</span><span class="plat">Android</span></div><div class="body"><h3>PixLite</h3><p class="tag">Compress, resize and convert photos, fully offline.</p><div class="actions"><a class="privlink" href="https://syedzubeen.github.io/pixlite-privacy/">Privacy policy</a></div></div></article>
+      <article class="app"><div class="titlebar"><span>PixLite</span><span class="plat">Android</span></div><div class="body"><h3>PixLite</h3><p class="tag">Compress, resize and convert photos on your phone.</p><div class="actions"><a class="privlink" href="https://syedzubeen.github.io/pixlite-privacy/">Privacy policy</a></div></div></article>
       <article class="app"><div class="titlebar"><span>Chipper</span><span class="plat">Android</span></div><div class="body"><h3>Chipper</h3><p class="tag">A calm, private weight tracker.</p><div class="actions"><a class="privlink" href="https://syedzubeen.github.io/chipper-privacy/">Privacy policy</a></div></div></article>
       <article class="app"><div class="titlebar"><span>PDF Tools</span><span class="plat">Android</span></div><div class="body"><h3>PDF Tools</h3><p class="tag">A pocket PDF workshop.</p><div class="actions"><a class="privlink" href="https://syedzubeen.github.io/pdftools-privacy/">Privacy policy</a></div></div></article>
     </section>
@@ -280,9 +280,9 @@
       <li>
         <span class="dot" aria-hidden="true">01</span>
         <div>
-          <h3>Works offline</h3>
-          <p>The core of each app runs without a connection. Cloud is opt-in,
-             never a requirement to get the job done.</p>
+          <h3>One job, done well</h3>
+          <p>Each app is built around a single task, without clutter or
+             a long setup getting in the way.</p>
         </div>
       </li>
       <li>
@@ -308,7 +308,7 @@
     <div class="foot-cols">
       <div>
         <span class="foot-brand">Zoob.in</span>
-        <p>Small, offline-first apps by Zubeen.</p>
+        <p>Small, focused apps by Zubeen.</p>
       </div>
       <div>
         <h4>Apps</h4>
@@ -326,7 +326,7 @@
       </div>
     </div>
     <div class="foot-fine">
-      <p>All apps are built for Android and designed offline-first. See each app's privacy policy for details on data collection.</p>
+      <p>All apps are built for Android. See each app's privacy policy for details on data collection.</p>
       <p>© <span id="year">2026</span> Zoob.in · Zubeen. All rights reserved.</p>
     </div>
   </footer>
@@ -360,7 +360,7 @@ const APPS = [
     id: 'pdftools', name: 'PDF Tools', category: 'Productivity',
     tagline: 'Merge, split and compress PDFs on your device.',
     desc: 'Merge, split, compress, organize, watermark and password-protect PDFs, turn images into PDFs, and read them in the built-in viewer. Files are processed on your phone and never uploaded.',
-    meta: 'Productivity · Offline-first', platform: 'Android',
+    meta: 'Productivity', platform: 'Android',
     play: 'https://play.google.com/store/apps/details?id=com.zubeen.pdftools',privacy: 'https://syedzubeen.github.io/pdftools-privacy/',
     glyph: '<path d="M12 4h11l7 7v22a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M23 4v7h7"/><path d="M15 20h10M15 25h10M15 30h6"/>'
   },
@@ -368,7 +368,7 @@ const APPS = [
     id: 'yatra', name: 'Delhi Metro Companion', category: 'Travel',
     tagline: 'Route map, fares and train timings.',
     desc: 'Plan Delhi Metro journeys with route options, DMRC published fares, first and last train timings, a network map and station search in English or Hindi. Unofficial app, not affiliated with DMRC.',
-    meta: 'Travel · Offline-first', platform: 'Android',
+    meta: 'Travel', platform: 'Android',
     play: 'https://play.google.com/store/apps/details?id=com.zubeen.delhimetrocompanion',privacy: 'https://syedzubeen.github.io/delhi-metro-companion-privacy/',
     glyph: '<rect x="7" y="8" width="26" height="20" rx="5"/><path d="M7 17h26"/><path d="M13 8v9M27 8v9"/><path d="M12 33l3-5M28 33l-3-5"/><circle cx="13" cy="24" r="1.4"/><circle cx="27" cy="24" r="1.4"/>'
   },
@@ -376,7 +376,7 @@ const APPS = [
     id: 'grevocab', name: 'GRE Vocab 2027', category: 'Education', status: 'building',
     tagline: '700 GRE words, a few minutes a day.',
     desc: 'Flashcards and quizzes for the current, shorter GRE, with daily goals, streaks and reminders. No account, and your progress stays on your phone. Not affiliated with ETS.',
-    meta: 'Education · Offline-first', platform: 'Android',
+    meta: 'Education', platform: 'Android',
     play: '', privacy: 'https://syedzubeen.github.io/gre-vocab-privacy/',
     glyph: '<rect x="11" y="5" width="23" height="23" rx="4"/><path d="M29 28v3a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4h2"/><path d="M17 17l4 4 8-8"/>'
   },
@@ -390,9 +390,9 @@ const APPS = [
   },
   {
     id: 'pixlite', name: 'PixLite', category: 'Photos',
-    tagline: 'Compress, resize and convert photos, fully offline.',
+    tagline: 'Compress, resize and convert photos on your phone.',
     desc: 'Shrink images for sharing, batch-resize to platform presets, and convert between formats. The processing itself runs on your device.',
-    meta: 'Photos · Offline-first', platform: 'Android',
+    meta: 'Photos', platform: 'Android',
     play: '', privacy: 'https://syedzubeen.github.io/pixlite-privacy/',
     glyph: '<rect x="4" y="7" width="32" height="26" rx="3"/><path d="M4 27l9-9 6 6 7-8 10 10"/><circle cx="14" cy="15" r="2.5"/>'
   },
@@ -400,7 +400,7 @@ const APPS = [
     id: 'chipper', name: 'Chipper', category: 'Health',
     tagline: 'A calm, private weight tracker.',
     desc: 'Log your weight, watch the trend, and keep your reading history on your device. No accounts, no subscriptions, no noise, just the line going where you want.',
-    meta: 'Health · Offline-first', platform: 'Android',
+    meta: 'Health', platform: 'Android',
     play: '', privacy: 'https://syedzubeen.github.io/chipper-privacy/',
     glyph: '<path d="M5 33V7M5 33h30"/><path d="M9 24l7-6 6 4 11-11"/><circle cx="33" cy="11" r="2.4"/>'
   },
@@ -408,15 +408,15 @@ const APPS = [
     id: 'stepwise', name: '10K Steps', category: 'Health',
     tagline: 'A minimal step counter, nothing to sync.',
     desc: 'Counts your steps in the background and shows the daily trend, with your step history kept only on your device.',
-    meta: 'Health · Offline-first', platform: 'Android',
+    meta: 'Health', platform: 'Android',
     play: '', privacy: 'https://syedzubeen.github.io/10ksteps-privacy/',
     glyph: '<path d="M14 6a3 3 0 1 1 6 0 3 3 0 0 1-6 0Z"/><path d="M17 11l-3 8 4 3-1 12"/><path d="M17 11l5 5-2 7 5 9"/><path d="M9 33h6M25 26h6"/>'
   },
   {
     id: 'imageconverter', name: 'Image Converter', category: 'Photos',
-    tagline: 'Convert, compress and resize images, offline.',
+    tagline: 'Convert, compress and resize images on your phone.',
     desc: 'Switch between image formats, shrink file size, or resize to a target dimension, all processed on-device with no upload step.',
-    meta: 'Photos · Offline-first', platform: 'Android',
+    meta: 'Photos', platform: 'Android',
     play: '', privacy: 'https://syedzubeen.github.io/image-converter-privacy/',
     glyph: '<rect x="5" y="9" width="18" height="18" rx="2"/><circle cx="10" cy="14" r="1.6"/><path d="M6 24l5-5 4 4 5-6" />' +
            '<path d="M28 13h7v7M35 13l-8 8" stroke-dasharray="3 3"/><path d="M35 27h-7v-7M28 27l8-8" stroke-dasharray="3 3"/>'
@@ -424,32 +424,32 @@ const APPS = [
   {
     id: 'qrlite', name: 'QRLite', category: 'Utility',
     tagline: 'Scan and generate QR codes, nothing else.',
-    desc: 'Scan QR codes and barcodes in real time, and generate your own for text, Wi-Fi, contacts or events. No network calls, no accounts, no clutter.',
-    meta: 'Utility · Offline-first', platform: 'Android',
+    desc: 'Scan QR codes and barcodes in real time, and generate your own for text, Wi-Fi, contacts or events. No accounts, no clutter.',
+    meta: 'Utility', platform: 'Android',
     play: '', privacy: 'https://syedzubeen.github.io/qrlite-privacy/',
     glyph: '<rect x="5" y="5" width="10" height="10" rx="1.5"/><rect x="25" y="5" width="10" height="10" rx="1.5"/><rect x="5" y="25" width="10" height="10" rx="1.5"/><path d="M25 25h6v6h-6zM33 25v10M25 33h4"/>'
   },
   {
     id: 'allconvert', name: 'AllConvert', category: 'Utility', status: 'building',
     tagline: 'Currency, BMI, fuel, temperature and engineering units, in one app.',
-    desc: 'Five converters in one small app, working offline except for live currency rates, which fall back to a cached rate with a visible last-updated time.',
-    meta: 'Utility · Offline-first', platform: 'Android',
+    desc: 'Five converters in one small app, with live currency rates and a visible last-updated time.',
+    meta: 'Utility', platform: 'Android',
     play: '', privacy: '#',
     glyph: '<path d="M8 14h20M22 8l6 6-6 6"/><path d="M32 26H12M18 20l-6 6 6 6"/>'
   },
   {
     id: 'resumebuilder', name: 'Resume Builder', category: 'Productivity', status: 'planned',
-    tagline: 'Build a resume and check its ATS score, offline.',
+    tagline: 'Build a resume and check its ATS score.',
     desc: 'Guided, form-based resume building with clean templates, on-device PDF export, and a rule-based ATS compatibility score with actionable tips. No account, no backend.',
-    meta: 'Productivity · Offline-first', platform: 'Android',
+    meta: 'Productivity', platform: 'Android',
     play: '', privacy: '',
     glyph: '<path d="M10 5h14l6 6v24a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/><path d="M24 5v6h6"/><path d="M13 18h14M13 23h14M13 28h9"/><circle cx="30" cy="30" r="4"/>'
   },
   {
     id: 'photoresizer', name: 'Photo Resizer', category: 'Photos', status: 'planned',
     tagline: 'Resize photos to fit Instagram, WhatsApp, and email presets.',
-    desc: 'Changes pixel dimensions and aspect ratio to platform presets, a job distinct from compressing. Offline, with no network permission at all.',
-    meta: 'Photos · Offline-first', platform: 'Android',
+    desc: 'Changes pixel dimensions and aspect ratio to platform presets, a job distinct from compressing.',
+    meta: 'Photos', platform: 'Android',
     play: '', privacy: '',
     glyph: '<rect x="5" y="5" width="18" height="18" rx="2"/><path d="M27 13h8v18h-18v-8" stroke-dasharray="3 3"/>'
   }
