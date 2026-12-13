@@ -91,7 +91,7 @@
 
     /* The apps grid: each app is a wireframe card, 1px ink border, an uppercase
        title bar, no shadow at rest, echoing Signal's form sheet. auto-fill lets
-       the grid flow from 1 to 4 columns; wide screens are fixed at 5. */
+       the grid flow from 1 to 4 columns; wide screens are fixed at 4, then 5. */
     .apps { display:grid; grid-template-columns:repeat(auto-fill, minmax(16rem,1fr));
             gap:1.1rem; }
     /* Wide screens: five across. The sidebar becomes a header row (its app list is
@@ -100,8 +100,13 @@
       .layout { grid-template-columns:minmax(0,1fr); gap:1.25rem; max-width:110rem; margin:0 auto; }
       .side nav { display:none; }
       main { max-width:none; }
-      .apps { grid-template-columns:repeat(5, minmax(0,1fr)); }
+      .apps { grid-template-columns:repeat(4, minmax(0,1fr)); }
     }
+    @media (min-width:90rem) { .apps { grid-template-columns:repeat(5, minmax(0,1fr)); } }
+    /* Phones: the app list would push the first card off screen; the footer has it. */
+    @media (max-width:40rem) { .side nav { display:none; } }
+    /* Mid widths: keep the intro clear of the floating theme button. */
+    @media (min-width:52rem) and (max-width:75rem) { .sub { padding-right:3.5rem; } }
     /* Category grouping: a section label per category, shown only when
        GROUP_BY_CATEGORY is on. Kept minimal so it scales to a directory. */
     .cat-label { grid-column:1/-1; font-size:.7rem; font-weight:700;
@@ -142,13 +147,13 @@
                     font-weight:700; text-transform:uppercase; letter-spacing:.07em;
                     color:var(--muted); border:1px dashed var(--line-strong);
                     border-radius:999px; padding:.15rem .6rem; margin-top:.2rem; }
-    .actions { display:flex; flex-wrap:wrap; align-items:center; gap:.9rem 1.1rem;
+    .actions { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem .7rem;
                margin-top:auto; padding-top:1rem; }
     /* Play pill: outlined, monochrome. Dead link for now, swap the href when
        the listing goes live. The "soon" tick keeps it honest until then. */
-    .play { display:inline-flex; align-items:center; gap:.5rem; text-decoration:none;
+    .play { display:inline-flex; align-items:center; gap:.35rem; white-space:nowrap; text-decoration:none;
             font-size:.82rem; font-weight:600; line-height:1;
-            padding:.55rem 1.1rem; border:1px solid var(--line-strong);
+            padding:.55rem .7rem; border:1px solid var(--line-strong);
             border-radius:999px; background:var(--ink); color:var(--bg);
             transition:opacity .15s ease; }
     .play:hover { opacity:.85; }
@@ -481,7 +486,7 @@ function playButton(a) {
 
 function card(a, i) {
   const priv = a.privacy
-    ? `<a class="privlink" href="${esc(a.privacy)}">Privacy policy</a>` : '';
+    ? `<a class="privlink" href="${esc(a.privacy)}" aria-label="${esc(a.name)} privacy policy">Privacy</a>` : '';
   // status: omit for shipped/shipping apps. 'building' = code exists, not yet
   // released (still shows the Play placeholder). 'planned' = design only, no
   // code yet (no Play button at all, nothing to install).
